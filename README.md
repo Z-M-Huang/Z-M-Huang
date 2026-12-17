@@ -11,6 +11,12 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/zhirong-mark-huang-1a96671a0/)
 [![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/markhuang_ai)
 
+<a href="https://www.credly.com/badges/1f62ea9d-0dad-40cc-875e-51fad5e59666/public_url">
+  <img src="https://cdn.markhuang.ai/images/certificates/CCA-P.webp" alt="Claude Certified Architect - Professional certificate" width="560" />
+</a>
+
+**[Verify Claude Certified Architect - Professional](https://www.credly.com/badges/1f62ea9d-0dad-40cc-875e-51fad5e59666/public_url)**
+
 <a href="https://verify.skilljar.com/c/9dx5s8vu8py4">
   <img src="https://cdn.markhuang.ai/images/certificates/CCA-F.webp" alt="Claude Certified Architect Foundations certificate" width="560" />
 </a>
